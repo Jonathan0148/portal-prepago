@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.git
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+coverage
+playwright-report
+test-results
+e2e
+*.md
+.vscode
+.DS_Store
